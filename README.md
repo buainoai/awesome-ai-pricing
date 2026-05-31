@@ -70,6 +70,8 @@ A curated list of AI pricing resources, tools, and calculators. Discover and com
 
 ## Comparison Tools & Calculators
 
+- [ModelHub (ai-model-cost)](https://github.com/AdamXiao-eolab/ai-model-cost) - Open-source CLI tool to compare AI model pricing across OpenAI, Anthropic, DeepSeek, Google, and more. Features real-time cost estimation and model performance comparison.
+
 - [Artificial Analysis](https://artificialanalysis.ai/models) - In-depth comparison of AI models.
 - [LLM Price](https://llm-price.com/) - Compare pricing for various LLMs.
 - [Helicone LLM Cost Calculator](https://www.helicone.ai/llm-cost) - Estimate costs for over 300 models.
