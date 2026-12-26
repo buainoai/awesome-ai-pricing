@@ -73,6 +73,7 @@ A curated list of AI pricing resources, tools, and calculators. Discover and com
 - [Artificial Analysis](https://artificialanalysis.ai/models) - In-depth comparison of AI models.
 - [LLM Price](https://llm-price.com/) - Compare pricing for various LLMs.
 - [Helicone LLM Cost Calculator](https://www.helicone.ai/llm-cost) - Estimate costs for over 300 models.
+- [Shuka Planet (数卡星球)](https://shukaplanet.com/en/) - Compare AI subscription prices (ChatGPT Plus, Claude, Gemini, etc.) across Chinese resellers, with dated price reports and a public JSON API.
 
 ## Infrastructure & Hosting
 
