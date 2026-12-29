@@ -73,6 +73,7 @@ A curated list of AI pricing resources, tools, and calculators. Discover and com
 - [Artificial Analysis](https://artificialanalysis.ai/models) - In-depth comparison of AI models.
 - [LLM Price](https://llm-price.com/) - Compare pricing for various LLMs.
 - [Helicone LLM Cost Calculator](https://www.helicone.ai/llm-cost) - Estimate costs for over 300 models.
+- [offers.ninja](https://offers.ninja/inference/) - Daily-verified LLM API, cloud GPU, and VPS pricing tracker with prompt-cache rates, renewal terms, and CC-BY-4.0 CSV/JSON exports ([dataset](https://github.com/true-compute/compute-price-index)).
 
 ## Infrastructure & Hosting
 
